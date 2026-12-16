@@ -1,0 +1,13 @@
+category_stutter2018_SI,category_stutter2018_text,rOC_mean_percent,rOC_se_percent,n_spatial_samples,n_studies,used_for_reactivity_factor
+Groundwaters,groundwater,9.9,1.5,23,2,FALSE
+Lakes,lakes,15.7,2.2,6,2,FALSE
+Leaf litter,leaf-litter extract,14.3,6.5,8,4,FALSE
+Rivers; agricultural,agricultural rivers,18.5,4.2,18,7,TRUE
+Rivers; forested,forested rivers,9.5,1.4,80,14,TRUE
+Rivers; peatland,moorland rivers,4.0,0.4,38,3,TRUE
+Urban runoff,urban runoff,17.1,2.3,18,5,TRUE
+Soil water; agricultural,agricultural source water,34.9,0.9,86,4,FALSE
+Soil water; forested,forest soil water,22.4,3.4,22,5,FALSE
+Soil water; peatland,moorland source waters,2.4,1.3,11,2,FALSE
+Sewage effluent,sewage effluent,44.8,9.8,27,5,FALSE
+Lowland wetlands,lowland fens,30.7,4.0,27,5,FALSE
