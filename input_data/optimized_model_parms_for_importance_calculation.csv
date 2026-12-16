@@ -1,0 +1,7 @@
+model;target;parameters;transformation
+gbr;c_imbal;{'learning_rate': 0.0018911001294483038, 'max_depth': 8, 'max_features': 9, 'n_estimators': 4200, 'subsample': 0.6};box-cox
+gbr;n_imbal;{'learning_rate': 0.001524207186070734, 'max_depth': 11, 'max_features': 7, 'n_estimators': 7300, 'subsample': 0.5};box-cox
+gbr;p_imbal;{'learning_rate': 0.0018696900876637153, 'max_depth': 11, 'max_features': 5, 'n_estimators': 3650, 'subsample': 0.7};box-cox
+gbr;median_DOC_TOC_bioav;{'learning_rate': 0.0019202958248987234, 'max_depth': 9, 'max_features': 4, 'n_estimators': 7275, 'subsample': 0.5};box-cox
+gbr;median_DIN;{'learning_rate': 0.00420545212113823, 'max_depth': 8, 'max_features': 3, 'n_estimators': 7475, 'subsample': 0.5};box-cox
+gbr;median_SRP;{'learning_rate': 0.0014628853574732998, 'max_depth': 10, 'max_features': 4, 'n_estimators': 6125, 'subsample': 0.5};box-cox
