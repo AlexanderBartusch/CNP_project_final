@@ -25,7 +25,7 @@
 #
 # INPUT:
 #   ../output_data/input_ML_learning/median_cnp_export_abs_conc_and_rfr_and_basin_feat.csv
-#     (written by p_17, or downloaded from Zenodo: https://zenodo.org/records/19088990)
+#     (written by p_17, or downloaded from Zenodo: https://doi.org/10.5281/zenodo.25328356)
 #   ../output_data/catchment_centroids.csv (written by p_13_filter_wq_data_HYBAS_CNP_available.ipynb, or from Zenodo)
 #   optional check: ../output_data/percentage_depletion_zones_sensitivity_reactivity_factor.csv
 #     (written by r04)

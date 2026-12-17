@@ -11,7 +11,7 @@ This repository contains Python and R code scripts to reproduce the results of t
 * HYDRORIVERS: HydroRIVERS_v10
 * TWI: TWI_global.tif file calculated in QGIS
 
-The data required for this project are permanently archived on [Zenodo](https://zenodo.org/records/17978253). The Zenodo repository includes:
+The data required for this project are permanently archived on [Zenodo](https://doi.org/10.5281/zenodo.25328356). The Zenodo repository includes:
 
 * raw data (unmodified), except the German water quality data (see below)
 * data description and all information regarding the original data sources and download procedures

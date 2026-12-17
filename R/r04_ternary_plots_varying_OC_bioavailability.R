@@ -26,7 +26,7 @@
 # INPUT:
 #   ../output_data/input_ML_learning/median_cnp_export_abs_conc_and_rfr_and_basin_feat.csv
 #   Written by p_17; also public on Zenodo (download and place it in
-#   output_data/input_ML_learning/): https://zenodo.org/records/19088990
+#   output_data/input_ML_learning/): https://doi.org/10.5281/zenodo.25328356
 #   Columns used: HYBAS_ID, median_DOC_TOC_bioav (rOC at 10.08 % reactivity, mg/L),
 #   median_DIN (mg/L), median_SRP (mg/L); one row per catchment (n = 3,496).
 #
