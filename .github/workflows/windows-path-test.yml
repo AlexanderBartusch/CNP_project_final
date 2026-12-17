@@ -1,0 +1,24 @@
+name: windows-path-test
+# Checks the fix for the Windows 260-character path limit (see .github/windows_path_check.py).
+on:
+  push:
+    branches: [ci-windows-path-test]
+  workflow_dispatch:
+
+jobs:
+  path-check:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Switch off long paths (Windows default on a normal PC)
+        shell: pwsh
+        run: |
+          $key = "HKLM:\SYSTEM\CurrentControlSet\Control\FileSystem"
+          "LongPathsEnabled before: " + (Get-ItemProperty $key).LongPathsEnabled
+          Set-ItemProperty $key -Name LongPathsEnabled -Value 0
+          "LongPathsEnabled now: " + (Get-ItemProperty $key).LongPathsEnabled
+      - name: Write all pipeline output files from a deep clone folder
+        run: python .github/windows_path_check.py
