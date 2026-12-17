@@ -4,14 +4,14 @@
 #   line 293: collinearity of catchment attributes)
 #
 # Description:
-#   Supplementary Figure S5: Spearman rank correlations between the 33
+#   Supplementary Figure S3: Spearman rank correlations between the 33
 #   catchment attributes used in the GBRT models (n = 3,496 catchments).
 #   Lower triangle, coefficients printed in each cell.
 #
 # INPUT:
 #   ../output_data/input_ML_learning/median_cnp_export_abs_conc_and_rfr_and_basin_feat.csv
 # OUTPUT:
-#   ../output_data/ML_analysis/figureS5_catchment_attribute_correlations.png
+#   ../output_data/ML_analysis/figureS_catchment_attribute_correlations.png
 #   ../output_data/ML_analysis/catchment_attribute_spearman_correlations.csv
 # Run: cd R && Rscript r12_figureS_catchment_attribute_correlations.R
 ############################################################################
@@ -63,6 +63,6 @@ p <- ggplot(long, aes(b, a, fill = rho)) +
   theme(axis.text.x = element_text(angle = 90, hjust = 1, vjust = 0.5),
         panel.grid = element_blank(), legend.position = "inside", legend.position.inside = c(0.8, 0.3), legend.direction = "horizontal", legend.key.width = unit(1.2, "cm"))
 
-ggsave(file.path(out_dir, "figureS5_catchment_attribute_correlations.png"), p,
+ggsave(file.path(out_dir, "figureS_catchment_attribute_correlations.png"), p,
        width = 22, height = 21, units = "cm", dpi = 300, bg = "white")
 cat("Pairs with |rho| > 0.7:", sum(abs(long$rho) > 0.7), "\n")

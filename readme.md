@@ -23,7 +23,7 @@ The raw water quality data for Germany cannot be published due to license restri
 
 # Quick start: reproduce all results
 
-This is the easiest way to reproduce the results of the manuscript (Figures 1 to 4 of the revised manuscript, the sensitivity analysis and Supplementary Figures S3 and S4). It starts from the preprocessed dataset on Zenodo, so you do not need the raw data. No programming knowledge is needed: you install three free programs and then type four commands. Tested with Python 3.13 and R 4.5.3.
+This is the easiest way to reproduce the results of the manuscript (Figures 1 to 4 of the revised manuscript, the sensitivity analysis and Supplementary Figures S3 to S5). It starts from the preprocessed dataset on Zenodo, so you do not need the raw data. No programming knowledge is needed: you install three free programs and then type four commands. Tested with Python 3.13 and R 4.5.3.
 
 ## Step 1: Install three programs (once)
 
@@ -169,15 +169,15 @@ The optimized hyperparameters selected from the randomized searches (p_20–p_25
 
 37. r05_OC_reactivity_factor_weighted_mean.R (sample-weighted mean OC reactivity of moorland rivers, forested rivers, urban runoff and agricultural rivers from Stutter et al. 2018; data in input_data/stutter2018_OC_reactivity_by_category.csv; run with `cd R && Rscript r05_OC_reactivity_factor_weighted_mean.R`)
 
-# To reproduce Supplementary Figures S3 and S4 and Table 2 of the revised manuscript (revision 1) run:
+# To reproduce Supplementary Figures S4 and S5 and Table 2 of the revised manuscript (revision 1) run:
 
-38. r08_figureS_pdp_absolute_concentrations.R (Figure S3: partial dependence of the absolute concentrations of rOC, rN and rP on the five attributes of Figure 4; reads the output of p_30a; writes figures/figureS_pdp_absolute_concentrations.png/.pdf and a summary of the changes along each attribute, pdp_absolute_change_summary.csv; run with `cd R && Rscript r08_figureS_pdp_absolute_concentrations.R`)
-39. r09_figureS_pdp_absolute_concentrations_top5.R (Figure S4: as r08, for the five most important attributes of each absolute-concentration model; reads the output of p_30b and the p_28 ranking files; writes figures/figureS_pdp_absolute_concentrations_top5.png/.pdf and pdp_absolute_change_summary_top5.csv; run with `cd R && Rscript r09_figureS_pdp_absolute_concentrations_top5.R`)
+38. r08_figureS_pdp_absolute_concentrations.R (Figure S4: partial dependence of the absolute concentrations of rOC, rN and rP on the five attributes of Figure 4; reads the output of p_30a; writes figures/figureS_pdp_absolute_concentrations.png/.pdf and a summary of the changes along each attribute, pdp_absolute_change_summary.csv; run with `cd R && Rscript r08_figureS_pdp_absolute_concentrations.R`)
+39. r09_figureS_pdp_absolute_concentrations_top5.R (Figure S5: as r08, for the five most important attributes of each absolute-concentration model; reads the output of p_30b and the p_28 ranking files; writes figures/figureS_pdp_absolute_concentrations_top5.png/.pdf and pdp_absolute_change_summary_top5.csv; run with `cd R && Rscript r09_figureS_pdp_absolute_concentrations_top5.R`)
 40. r11_table2_absolute_vs_rfr_changes.R (Table 2 of the revised manuscript: predicted changes in the absolute and Redfield-normalized concentrations of rOC, rN and rP from the 5th to the 95th percentile of the five attributes of Figure 4; reads the outputs of p_30 and r08, so run it after r08; writes output_data/ML_analysis/table2_absolute_vs_rfr_changes.csv/.md; run with `cd R && Rscript r11_table2_absolute_vs_rfr_changes.R`)
 
-# To reproduce Supplementary Figure S5 of the revised manuscript (correlations between the catchment attributes) run:
+# To reproduce Supplementary Figure S3 of the revised manuscript (correlations between the catchment attributes) run:
 
-41. r12_figureS_catchment_attribute_correlations.R (Spearman rank correlations between the 33 catchment attributes used in the machine learning models; reads output_data/input_ML_learning/median_cnp_export_abs_conc_and_rfr_and_basin_feat.csv; writes output_data/ML_analysis/figureS5_catchment_attribute_correlations.png and catchment_attribute_spearman_correlations.csv; run with `cd R && Rscript r12_figureS_catchment_attribute_correlations.R`)
+41. r12_figureS_catchment_attribute_correlations.R (Spearman rank correlations between the 33 catchment attributes used in the machine learning models; reads output_data/input_ML_learning/median_cnp_export_abs_conc_and_rfr_and_basin_feat.csv; writes output_data/ML_analysis/figureS_catchment_attribute_correlations.png and catchment_attribute_spearman_correlations.csv; run with `cd R && Rscript r12_figureS_catchment_attribute_correlations.R`)
 
 # To reproduce the conceptual Figure 1 of the revised manuscript, or to try your own scenarios, run:
 
