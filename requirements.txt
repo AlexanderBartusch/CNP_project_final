@@ -1,50 +1,22 @@
+# Python packages for the notebooks of steps C (p_19) and D (p_26 to p_33).
+# Versions tested in revision 1 (December 2026) with Python 3.13.13 on Linux.
+# Newer versions of scikit-learn (>= 1.7), pandas (>= 3.0) and matplotlib (>= 3.10) are not compatible.
+# Install with: pip install -r requirements.txt
+pandas==2.2.3
+numpy==2.2.3
+scipy==1.18.1
+scikit-learn==1.6.1
+matplotlib==3.9.4
+seaborn==0.13.2
+lightgbm==4.7.0
+joblib==1.6.0
+openpyxl          # p_19 (Excel output); not version-tested
+papermill==2.7.0  # run_from_preprocessed.sh
+ipykernel==7.4.0  # run_from_preprocessed.sh
 
-# required python modules:
+# Only for steps A to C (from the raw data) and p_32; not version-tested in revision 1:
+# geopandas, geodatasets, shapely, rasterstats, plotnine, tqdm, shap, pyartemis
 
-pandas
-numpy
-matplotlib.pyplot
-glob
-plotnine
-os
-geopandas as gpd
-geodatasets
-shapely
-from shapely.geometry import Point
-glob
-tqdm
-time
-pickle
-multiprocessing
-seaborn
-scipy
-openpyxl
-scikit-learn
-lightgbm
-shap
-ast
-pyartemis
-
-
-required R packages:
-
-exactextractr
-terra
-sf
-tidyverse
-ggplot2
-ggpubr
-ggtern
-dplyr
-lubridate
-readxl
-rnaturalearth
-patchwork
-latex2exp
-grid
-purrr
-
-
-
-
-
+# R packages (R 4.5.3), tested in revision 1 for r04 to r12 (install with: Rscript install_R_packages.R):
+#   tidyverse 2.0.0, ggplot2 4.0.3, ggtern 4.0.0, cowplot 1.2.0, maps 3.4.4, gridExtra, svglite 2.2.2
+# Only for r_01 (step C): exactextractr, terra, sf
