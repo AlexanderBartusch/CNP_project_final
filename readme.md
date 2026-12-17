@@ -177,7 +177,7 @@ The optimized hyperparameters selected from the randomized searches (p_20–p_25
 
 # To reproduce Supplementary Figure S3 of the revised manuscript (correlations between the catchment attributes) run:
 
-41. r12_figureS_catchment_attribute_correlations.R (Spearman rank correlations between the 33 catchment attributes used in the machine learning models; reads output_data/input_ML_learning/median_cnp_export_abs_conc_and_rfr_and_basin_feat.csv; writes output_data/ML_analysis/figureS_catchment_attribute_correlations.png and catchment_attribute_spearman_correlations.csv; run with `cd R && Rscript r12_figureS_catchment_attribute_correlations.R`)
+41. r12_figureS_catchment_attribute_correlations.R (Spearman rank correlations between the 33 catchment attributes used in the machine learning models; reads output_data/input_ML_learning/median_cnp_export_abs_conc_and_rfr_and_basin_feat.csv; writes figures/figureS_catchment_attribute_correlations.png and output_data/ML_analysis/catchment_attribute_spearman_correlations.csv; run with `cd R && Rscript r12_figureS_catchment_attribute_correlations.R`)
 
 # To reproduce the conceptual Figure 1 of the revised manuscript, or to try your own scenarios, run:
 

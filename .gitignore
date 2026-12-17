@@ -11,3 +11,12 @@ output_data/*
 !output_data/.gitkeep
 !input_data/optimized_model_parms_for_importance_calculation.csv
 .venv/
+
+# Quarto sources of manuscript and supplement (export_manuscript_to_repo.py):
+# not pushed before publication; remove this line after publication
+manuscript/
+# render output of the manuscript sources (stays ignored after publication)
+manuscript/output/
+manuscript/**/*.tex
+manuscript/**/*.lines
+manuscript/**/*_files/
