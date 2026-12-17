@@ -86,7 +86,7 @@ This downloads the preprocessed dataset from Zenodo and runs all analyses (about
 
 **If something goes wrong:** the message on the screen names the step that failed and a log file with details. If Python or R is not found although it is installed, give its location, for example `PYTHON="/c/Users/<your name>/AppData/Local/Programs/Python/Python313/python.exe" bash setup.sh` or `RSCRIPT="/c/Program Files/R/R-4.5.3/bin/Rscript.exe" bash setup.sh`.
 
-*Details for experienced users:* run_from_preprocessed.sh runs p_19, p_27 to p_33 and the R scripts r04 to r11. The hyperparameter searches p_20 to p_26 are not repeated; their results are in input_data/. p_18 (correlation matrix; needs intermediate files of steps B and C) and p_32 (feature interactions; needs additional packages) are not included. Executed copies of the notebooks are written to output_data/executed_notebooks/.
+*Details for experienced users:* run_from_preprocessed.sh runs p_19, p_27 to p_33 and the R scripts r04 to r12. The hyperparameter searches p_20 to p_26 are not repeated; their results are in input_data/. p_18 (correlation matrix; needs intermediate files of steps B and C) and p_32 (feature interactions; needs additional packages) are not included. Executed copies of the notebooks are written to output_data/executed_notebooks/.
 
 
 # Full workflow from the raw data
@@ -175,9 +175,13 @@ The optimized hyperparameters selected from the randomized searches (p_20–p_25
 39. r09_figureS_pdp_absolute_concentrations_top5.R (Figure S4: as r08, for the five most important attributes of each absolute-concentration model; reads the output of p_30b and the p_28 ranking files; writes figures/figureS_pdp_absolute_concentrations_top5.png/.pdf and pdp_absolute_change_summary_top5.csv; run with `cd R && Rscript r09_figureS_pdp_absolute_concentrations_top5.R`)
 40. r11_table2_absolute_vs_rfr_changes.R (Table 2 of the revised manuscript: predicted changes in the absolute and Redfield-normalized concentrations of rOC, rN and rP from the 5th to the 95th percentile of the five attributes of Figure 4; reads the outputs of p_30 and r08, so run it after r08; writes output_data/ML_analysis/table2_absolute_vs_rfr_changes.csv/.md; run with `cd R && Rscript r11_table2_absolute_vs_rfr_changes.R`)
 
+# To reproduce Supplementary Figure S5 of the revised manuscript (correlations between the catchment attributes) run:
+
+41. r12_figureS_catchment_attribute_correlations.R (Spearman rank correlations between the 33 catchment attributes used in the machine learning models; reads output_data/input_ML_learning/median_cnp_export_abs_conc_and_rfr_and_basin_feat.csv; writes output_data/ML_analysis/figureS5_catchment_attribute_correlations.png and catchment_attribute_spearman_correlations.csv; run with `cd R && Rscript r12_figureS_catchment_attribute_correlations.R`)
+
 # To reproduce the conceptual Figure 1 of the revised manuscript, or to try your own scenarios, run:
 
-41. r10_figure1_concept_scenarios.R (hypothesized effects of catchment drivers on the concentrations of rOC, rN and rP and on their Redfield-normalized shares; needs no data; the scenarios are defined in a small table at the top of the script, where you can change the concentrations or add your own scenarios; writes figures/figure1_concept_scenarios.png/.pdf; run with `cd R && Rscript r10_figure1_concept_scenarios.R`)
+42. r10_figure1_concept_scenarios.R (hypothesized effects of catchment drivers on the concentrations of rOC, rN and rP and on their Redfield-normalized shares; needs no data; the scenarios are defined in a small table at the top of the script, where you can change the concentrations or add your own scenarios; writes figures/figure1_concept_scenarios.png/.pdf; run with `cd R && Rscript r10_figure1_concept_scenarios.R`)
 
 
 
@@ -185,7 +189,7 @@ The optimized hyperparameters selected from the randomized searches (p_20–p_25
 
 Python version 3.9.12 was used in the data analyses.
 
-Revision 1 (December 2026): the notebooks p_27 to p_31 (including p_30a and p_30b) and p_33 were rerun and tested on Linux with Python 3.13.13, scikit-learn 1.6.1, pandas 2.2.3, numpy 2.2.3, scipy 1.18.1, matplotlib 3.9.4 and lightgbm 4.7.0. Newer versions of scikit-learn (1.7 or later), pandas (3.0 or later) and matplotlib (3.10 or later) are not compatible with these notebooks. The R scripts r04 to r11 were tested with R 4.5.3, ggplot2 4.0.3, ggtern 4.0.0, cowplot 1.2.0, tidyverse 2.0.0, maps 3.4.4, svglite 2.2.2.
+Revision 1 (December 2026): the notebooks p_27 to p_31 (including p_30a and p_30b) and p_33 were rerun and tested on Linux with Python 3.13.13, scikit-learn 1.6.1, pandas 2.2.3, numpy 2.2.3, scipy 1.18.1, matplotlib 3.9.4 and lightgbm 4.7.0. Newer versions of scikit-learn (1.7 or later), pandas (3.0 or later) and matplotlib (3.10 or later) are not compatible with these notebooks. The R scripts r04 to r12 were tested with R 4.5.3, ggplot2 4.0.3, ggtern 4.0.0, cowplot 1.2.0, tidyverse 2.0.0, maps 3.4.4, svglite 2.2.2.
 
 The Python code within this repository only uses the following Python modules:
 

@@ -17,6 +17,6 @@ ipykernel==7.4.0  # run_from_preprocessed.sh
 # Only for steps A to C (from the raw data) and p_32; not version-tested in revision 1:
 # geopandas, geodatasets, shapely, rasterstats, plotnine, tqdm, shap, pyartemis
 
-# R packages (R 4.5.3), tested in revision 1 for r04 to r11 (install with: Rscript install_R_packages.R):
+# R packages (R 4.5.3), tested in revision 1 for r04 to r12 (install with: Rscript install_R_packages.R):
 #   tidyverse 2.0.0, ggplot2 4.0.3, ggtern 4.0.0, cowplot 1.2.0, maps 3.4.4, gridExtra, svglite 2.2.2
 # Only for r_01 (step C): exactextractr, terra, sf

@@ -73,12 +73,13 @@ run "$D/p_30b_partial_dependence_values_absolute_concentrations_top5_supplement.
 run "$D/p_31_orig_scale_partial_dependence_plots.ipynb" "$D" p_31.ipynb
 run "$D/p_33_model_predictions_optimized_models.ipynb" "$D" p_33.ipynb
 
-# R: OC reactivity factor, sensitivity analysis, Figures 1 and 3, Supplementary Figures S3 and S4
+# R: OC reactivity factor, sensitivity analysis, Figures 1 and 3, Supplementary Figures S3 to S5, Table 2
 cd "$ROOT/R"
 for r in r05_OC_reactivity_factor_weighted_mean r04_ternary_plots_varying_OC_bioavailability \
          r06_figure1_ternary_map_barplots r07_figure3_pdp_ternary \
          r08_figureS_pdp_absolute_concentrations r09_figureS_pdp_absolute_concentrations_top5 \
-         r10_figure1_concept_scenarios r11_table2_absolute_vs_rfr_changes; do
+         r10_figure1_concept_scenarios r11_table2_absolute_vs_rfr_changes \
+         r12_figureS_catchment_attribute_correlations; do
   echo "$(date +%T) $r"
   "$RSCRIPT" "$r.R" > "$OUT/$r.log" 2>&1 || { echo "FAILED: $r, see $OUT/$r.log"; exit 1; }
 done
