@@ -1,6 +1,6 @@
 ############################################################################
 # author Alexander Bartusch
-# last change: 16.12.2026 (revision 1, Science Advances aeh5021: rOC sensitivity)
+# last change: 21.12.2026 (revision 1, Science Advances aeh5021: rOC sensitivity)
 #
 # Description:
 #   This script generates a series of ternary plots assuming different fractions of
@@ -15,7 +15,7 @@
 #     SRP = soluble reactive phosphorus, RFR = Redfield ratio (C:N:P = 106:16:1, molar).
 #
 #   OC reactivity factors (edit ONE line: `reactivity_factors` below):
-#     2 %     boreal streams, short-term bioassays (Rulli et al. 2022; Berggren et al. 2025)
+#     2 %     boreal waters, short-term bioassays (Rulli et al. 2022; Berggren et al. 2025)
 #     4 %     moorland rivers (Stutter et al. 2018)
 #     6.9 %   forested headwater stream, flume experiment (Pasqualini et al. 2024)
 #     10.08 % weighted average calculated from data compiled by Stutter et al. 2018
@@ -68,7 +68,7 @@ if (!dir.exists(out_folder)) dir.create(out_folder, recursive = TRUE)
 # Add or remove a factor by editing this vector only; names are used as plot/table labels.
 # Panels are tagged a, b, c, ... in the order given here.
 reactivity_factors <- c(
-  "2% boreal streams"              = 2,      # short-term bioassays (Rulli et al. 2022; Berggren et al. 2025)
+  "2% boreal waters"               = 2,      # short-term bioassays (Rulli et al. 2022; Berggren et al. 2025)
   "4% moorland rivers"             = 4,      # Stutter et al. 2018
   "6.9% forested headwater stream" = 6.9,    # flume experiment (Pasqualini et al. 2024)
   "10.1% (used in main text)"     = 10.08,  # calculated from data compiled by Stutter et al. 2018 (main text)
