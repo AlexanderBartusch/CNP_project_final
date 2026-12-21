@@ -9,7 +9,7 @@ library(sf)
 
 
 # set working directory:
-setwd("../../input_data/geodata")
+setwd("../input_data/geodata")  # relative to the R folder
 
 # read tif file TWI_global.tif: use terra::rast to read in tif file
 twi_global<-terra::rast("TWI_global.tif")
